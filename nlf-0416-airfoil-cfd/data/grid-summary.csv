@@ -1,0 +1,4 @@
+mesh_elements,minimum_orthogonal_quality,maximum_aspect_ratio,maximum_skewness,lift_coefficient,drag_coefficient
+40284,0.0101,267550,0.28,0.47175,0.011839
+80509,0.28543,420790,0.24,0.47013,0.011857
+148364,0.011,250740,0.26,0.47108,0.011869
