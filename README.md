@@ -2,6 +2,8 @@
 
 Selected coursework in aerodynamics, flight dynamics, control, and propulsion.
 
+**Graduate coursework (2023–2025)** · [Five aerospace engineering courses and their projects](graduate-coursework/)
+
 | Project | Year | Tools | Evidence |
 | --- | --- | --- | --- |
 | [NLF(1)-0416 airfoil CFD](nlf-0416-airfoil-cfd/) | 2021 | ANSYS Fluent | Three meshes, flow-field images, and surface-pressure data |
