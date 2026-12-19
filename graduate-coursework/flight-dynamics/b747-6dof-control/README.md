@@ -12,4 +12,8 @@ I modeled Boeing 747-200 flight dynamics and analyzed closed-loop responses for 
 
 The course report documents the subsystems and example response plots. The study uses Boeing 747-200 aerodynamic derivatives from Roskam's flight-dynamics reference.
 
+## Simulink model
+
+[SixDOF_B747_R2019b.slx](SixDOF_B747_R2019b.slx) contains the submitted course model. Its saved Simulink release is R2023a. The model includes Aerospace Blockset and shared library blocks. The trajectory below comes from the archived report.
+
 ![Archived three-dimensional trajectory from the Boeing 747-200 coursework simulation](figures/archived-trajectory.jpg)
